@@ -1,0 +1,35 @@
+{
+  "name": "email-dns-check",
+  "version": "0.1.0",
+  "description": "Check SPF, DKIM, DMARC and MX records of a sending domain from the command line or Node. Zero dependencies.",
+  "keywords": ["spf", "dkim", "dmarc", "mx", "dns", "email", "deliverability", "email-authentication", "cli"],
+  "license": "MIT",
+  "author": "Mailbase <contact@mailbase.studio> (https://mailbase.studio)",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "email-dns-check": "bin/email-dns-check.js"
+  },
+  "files": ["bin", "src", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://github.com/amintt2/email-dns-check#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amintt2/email-dns-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amintt2/email-dns-check/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}
