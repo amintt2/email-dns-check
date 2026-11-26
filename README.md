@@ -106,8 +106,12 @@ Node 18 or newer.
 
 ---
 
-A hosted version of the same check is at
-[mailbase.studio/tools/domain-check](https://mailbase.studio/tools/domain-check).
+Hosted browser versions of the same checks (no install required):
+
+- [Full domain check (SPF, DKIM, DMARC, MX)](https://mailbase.studio/tools/domain-check)
+- [SPF checker](https://mailbase.studio/tools/spf-checker)
+- [DKIM checker](https://mailbase.studio/tools/dkim-checker)
+- [DMARC checker](https://mailbase.studio/tools/dmarc-checker)
 
 ## License
 
